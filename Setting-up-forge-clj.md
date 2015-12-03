@@ -1,4 +1,4 @@
-#Tutorial 0: Setting up forge-clj
+#Setting up forge-clj
 
 ##Requirements:
 
