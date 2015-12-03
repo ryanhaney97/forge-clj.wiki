@@ -32,3 +32,12 @@
 - You should now have a mod! To run your mod, open the console, navigate to the folder that has build.gradle in it, and run the command *./gradlew runClient* on mac/linux, or *gradlew runClient* on windows.
 
 - If Minecraft boots, well done! You should now have a mod. To make sure you actually do, click the Mods button, and see if your mod is in the list of Mods. If it is, that means you can move on to the next tutorial!
+
+- As an example, here is a sample. The name in this case is *yoshiquest*, the mod name is *test-mod*, and the version is *"0.0.1"*
+
+```clojure
+(ns yoshiquest.test-mod.core
+  :refer [forge-clj.core [defmod]])
+
+(defmod yoshiquest.test-mod.core test-mod "0.0.1")
+```
