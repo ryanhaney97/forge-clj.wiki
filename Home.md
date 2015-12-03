@@ -4,4 +4,4 @@ Here is where I'll post tutorials for forge-clj, as well as the generated api do
 
 ## Tutorials
 
-- None so far! Check back later.
+- [Tutorial 0: Setting up forge-clj](../Tutorial-0:-Setting-up-forge-clj)
