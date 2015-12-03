@@ -41,3 +41,5 @@
 
 (defmod yoshiquest.test-mod.core test-mod "0.0.1")
 ```
+
+- As a side note, when your mod is complete and ready to be tested on a normal minecraft installation/is ready to be distributed, be sure to run *./gradlew build* or *gradlew build* before doing so. The jar created by runClient is broken if used outside of the development environment for some reason, so just be sure to build first.
