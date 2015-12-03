@@ -1,4 +1,4 @@
-#Tutorial 1: Writing and Running a Basic Mod
+#Writing and Running a Basic Mod
 
 ##Requirements
 
