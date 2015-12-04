@@ -7,3 +7,5 @@ Here is where I'll post tutorials for forge-clj, as well as the generated api do
 - [Setting up forge-clj](./Setup)
 
 - [Writing and Running a Basic Mod](./Basic-Mod)
+
+- [Setting Up Your Proxies](./Proxies)
