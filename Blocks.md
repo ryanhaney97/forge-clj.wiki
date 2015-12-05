@@ -116,3 +116,5 @@
   :step-sound Block/soundTypeStone
   :creative-tab CreativeTabs/tabBlock)
 ```
+
+Up next, we'll try adding an item!
