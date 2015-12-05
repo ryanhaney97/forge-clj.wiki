@@ -3,6 +3,7 @@
 ##Requirements
 
 - forge-clj needs to be set up as described in the previous tutorial.
+- Some basic knowledge of Clojure.
 
 ##Instructions
 
