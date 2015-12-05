@@ -4,10 +4,10 @@ Here is where I'll post tutorials for forge-clj, as well as the generated api do
 
 ## Tutorials
 
-- [Setting up forge-clj](./Setup)
+1. [Setting up forge-clj](./Setup)
 
-- [Writing and Running a Basic Mod](./Basic-Mod)
+2. [Writing and Running a Basic Mod](./Basic-Mod)
 
-- [Setting Up Your Proxies](./Proxies)
+3. [Setting Up Your Proxies](./Proxies)
 
-- [Adding a Block](./Blocks)
+4. [Adding a Block](./Blocks)
