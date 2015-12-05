@@ -63,7 +63,7 @@
 
 ```clojure
 (ns yoshiquest.test-mod.core
-  :require [forge-clj.core :refer [defmod]])
+  (:require [forge-clj.core :refer [defmod]]))
 
 (defmod yoshiquest.test-mod.core test-mod "0.0.1"
   :common {:init yoshiquest.test-mod.common/common-init})
