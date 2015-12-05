@@ -16,7 +16,8 @@
 
 ```clojure
 (ns <yourusername>.<yourmodname>.core
-  (:require [forge-clj.core :refer [defmod]]))
+  (:require
+    [forge-clj.core :refer [defmod]]))
 ```
       
 - This tells Clojure that we're using the **forge-clj.core** namespace, and that we're using **defmod** from that namespace. There are a few other ways to include things from other namespaces (other files), but this is fine.
@@ -37,7 +38,8 @@
 
 ```clojure
 (ns yoshiquest.test-mod.core
-  (:require [forge-clj.core :refer [defmod]]))
+  (:require
+    [forge-clj.core :refer [defmod]]))
 
 (defmod yoshiquest.test-mod.core test-mod "0.0.1")
 ```
