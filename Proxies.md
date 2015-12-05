@@ -79,4 +79,4 @@
   (println "\n\nHello World!\n\n"))
 ```
 
-- That's all for this tutorial! Next up, [we'll look at adding some blocks to our mod!](./Blocks).
+- That's all for this tutorial! Next up, [we'll look at adding some blocks to our mod!](./Blocks)
