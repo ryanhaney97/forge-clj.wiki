@@ -88,3 +88,5 @@
   :unlocalized-name "test-item"
   :creative-tab CreativeTabs/tabMisc)
 ```
+
+- Next up, we'll go over the resources folder, as well as lang and texture files!
