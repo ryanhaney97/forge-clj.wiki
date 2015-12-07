@@ -117,4 +117,4 @@
   :creative-tab CreativeTabs/tabBlock)
 ```
 
-Up next, we'll try adding an item!
+Up next, [we'll try adding an item](./Items)!
