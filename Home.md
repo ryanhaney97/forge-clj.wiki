@@ -13,3 +13,5 @@ Here is where I'll post tutorials for forge-clj, as well as the generated api do
 0. [Adding a Block](./Blocks)
 
 0. [Adding an Item](./Items)
+
+0. [Resources: Language Files](./Language-Files)
