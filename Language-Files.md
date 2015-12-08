@@ -3,7 +3,7 @@
 ##Requirements
 
 - A mod.
-- Something to add names to.
+- Something to add names to (such as a block or item).
 
 ##Instructions
 
