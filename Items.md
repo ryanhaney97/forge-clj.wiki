@@ -89,4 +89,4 @@
   :creative-tab CreativeTabs/tabMisc)
 ```
 
-- Next up, we'll go over the resources folder, as well as lang and texture files!
+- Next up, we'll go over [how to change those icky names our items and blocks currently have into what we want!](./Language-Files)
