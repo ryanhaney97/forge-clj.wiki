@@ -30,4 +30,4 @@ item.test-item.name=Test Item
 tile.test-block.name=Test Block
 ```
 
-- That's all for now! Next, we'll look at adding textures to our blocks and items!
+- That's all for now! Next, we'll look at [adding textures to our blocks and items!](./Textures)
