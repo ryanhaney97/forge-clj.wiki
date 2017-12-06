@@ -1,11 +1,11 @@
-#Writing and Running a Basic Mod
+# Writing and Running a Basic Mod
 
-##Requirements
+## Requirements
 
 - forge-clj needs to be set up as described in the previous tutorial.
 - Some basic knowledge of Clojure.
 
-##Instructions
+## Instructions
 
 - In your core.clj file, you now need to write the namespace declaration. Your **namespace** is equivalent to your package in java, for those who know it. Otherwise, an example would be (assuming you named the folders as I described in the previous tutorial):
 
