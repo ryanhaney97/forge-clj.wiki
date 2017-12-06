@@ -1,11 +1,11 @@
-#Setting up forge-clj
+# Setting up forge-clj
 
-##Requirements:
+## Requirements:
 
 - A computer.
 - Java (look this up somewhere else if you don't have it for some weird reason).
 
-##Instructions:
+## Instructions:
 
 - Download and extract the Minecraft Forge source stuff (use the link latter if you need help), then after extracting it, download and extract the forge-clj devkit (downloadable on the main github page) into the same folder, when asked to overwrite files, say "yes".
 
