@@ -1,11 +1,11 @@
-#Resources: Language files
+# Resources: Language files
 
-##Requirements
+## Requirements
 
 - A mod.
 - Something to add names to (such as a block or item).
 
-##Instructions
+## Instructions
 
 - This section won't have much programming in it, but is here to explain how to add language files to your mod. *If you have already modded Minecraft before, this is the same as with java and you can skip this tutorial.* Otherwise, read on.
 
