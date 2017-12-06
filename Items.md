@@ -1,10 +1,10 @@
-#Adding an Item
+# Adding an Item
 
-##Requirements
+## Requirements
 
 - A working common proxy.
 
-##Instructions
+## Instructions
 
 - Adding an Item is very similar to adding a block.
 
@@ -52,7 +52,7 @@
 
 - Finally, here's a full version containing everything, with the name being "yoshiquest", and the mod name being "test-mod":
 
-###core.clj:
+### core.clj:
 
 ```clojure
 (ns yoshiquest.test-mod.core
@@ -63,7 +63,7 @@
   :common {:init yoshiquest.test-mod.common/common-init})
 ```
 
-###common.clj:
+### common.clj:
 
 ```clojure
 (ns yoshiquest.test-mod.common
@@ -75,7 +75,7 @@
   (register test-item "test-item"))
 ```
 
-###items.clj:
+### items.clj:
 
 ```clojure
 (ns yoshiquest.test-mod.items
