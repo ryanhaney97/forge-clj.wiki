@@ -1,10 +1,10 @@
-#Setting Up Your Proxies
+# Setting Up Your Proxies
 
-##Requirements
+## Requirements
 
 - Requires a mod to already be defined.
 
-##Instructions
+## Instructions
 
 - Ok, before we can truly start doing things, we first need to create some proxies.
 
@@ -59,7 +59,7 @@
 
 - Here's some more example code with the <>s filled in, assuming my user name is "yoshiquest" and my mod is called "test-mod":
 
-###core.clj:
+### core.clj:
 
 ```clojure
 (ns yoshiquest.test-mod.core
@@ -70,7 +70,7 @@
   :common {:init yoshiquest.test-mod.common/common-init})
 ```
 
-###common.clj:
+### common.clj:
 
 ```clojure
 (ns yoshiquest.test-mod.common)
