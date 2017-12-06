@@ -1,10 +1,10 @@
-#Adding a Block
+# Adding a Block
 
-##Requirements
+## Requirements
 
 - A working common proxy.
 
-##Instructions
+## Instructions
 
 - Now that we have a working proxy, we can finally add our first block.
 
@@ -77,7 +77,7 @@
 
 - Finally, here's a full version containing everything, with the name being "yoshiquest", and the mod name being "test-mod":
 
-###core.clj:
+### core.clj:
 
 ```clojure
 (ns yoshiquest.test-mod.core
@@ -88,7 +88,7 @@
   :common {:init yoshiquest.test-mod.common/common-init})
 ```
 
-###common.clj:
+### common.clj:
 
 ```clojure
 (ns yoshiquest.test-mod.common
@@ -100,7 +100,7 @@
   (register test-block "test-block"))
 ```
 
-###blocks.clj:
+### blocks.clj:
 
 ```clojure
 (ns yoshiquest.test-mod.blocks
