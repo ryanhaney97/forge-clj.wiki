@@ -1,12 +1,12 @@
-#Resources: Adding Textures
+# Resources: Adding Textures
 
-##Requirements
+## Requirements
 
 - A mod.
 - Something to add a texture to.
 - A texture.
 
-##Instructions
+## Instructions
 
 - First of all, you should make sure that you have a texture. The size of the texture is usually a multiple of 16 that is the same on both sides (16x16, 32x32, 64x64, and that's usually the highest). So long as this is the case, you should have no problem loading the texture into the game. If you just need something simple for this tutorial, just create a white 16x16 square for this purpose.
 
